@@ -9,3 +9,6 @@ This permission also helps the add-on insert the email data even if you aren't l
 This permission simply allows the add-on to open the appropriate Outlook website in a new tab and close any accidental duplicate tabs that may be created.
 
 This also allows the add-on to save the message to temporary storage if you are not signed into Outlook and then send the message data back to the Outlook website once you are signed in.
+
+## Access your data for all websites *(Optional)*
+This permission is only required if you are using the feature that puts a "send email" button in the Firefox context menu. You will be asked to grant this permission if you activate that feature. This permission simply allows the add-on to read the text that you have highlighted on a website so that it can create an email to send to that address.
